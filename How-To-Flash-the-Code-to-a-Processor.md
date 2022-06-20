@@ -21,7 +21,7 @@ Open in develop mode,
 * Pico and Wroom Boards - Choose **ESP32**
 * C3Mini Boards - Choose **ESP32C3**
 
-![image](https://user-images.githubusercontent.com/281145/174524871-2a47e8ae-8ac8-44e9-b8fb-7397e4f806c2.png)
+![image](https://user-images.githubusercontent.com/281145/174526548-1bb3170d-4e0a-4904-9fbf-1c3d7cfcc2ee.png)
 
 Setup like the following
 
