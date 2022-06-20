@@ -24,7 +24,7 @@ Open in develop mode,
 ![image](https://user-images.githubusercontent.com/281145/174526548-1bb3170d-4e0a-4904-9fbf-1c3d7cfcc2ee.png)
 
 Setup like the following
-*Pick the correct subfolder from Artifacts for your board.* Shown here with the C3Mini
+**Pick the correct subfolder from Artifacts for your board.** Shown here with the C3Mini
 
 ![espflashdownloadtool](https://user-images.githubusercontent.com/281145/174525237-e97584cd-a2dc-4b25-aa93-3d176ea0a46a.png)
 
