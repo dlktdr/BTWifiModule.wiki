@@ -24,14 +24,15 @@ Open in develop mode,
 
 ![image](https://user-images.githubusercontent.com/281145/174526548-1bb3170d-4e0a-4904-9fbf-1c3d7cfcc2ee.png)
 
-Setup like the following
-**Pick the correct subfolder from Artifacts .zip file for your board.** Shown here with the C3Mini
+Setup like the following photo,
+* **Pick the correct subfolder from Artifacts .zip file for your board.** Shown here with the C3Mini
+* Change the COM port to the correct one for your board.
+* If you get programming errors try a lower baud rate e.g. 460800
+* If it won't start try holding the boot button. Press the EN/Reset button once. Then release the boot and try again. This should put it into bootloader mode
 
 ![espflashdownloadtool](https://user-images.githubusercontent.com/281145/174525237-e97584cd-a2dc-4b25-aa93-3d176ea0a46a.png)
 
 Choose Start.
-
-If it won't start try holding the boot button. Press the EN/Reset button once. Then try again.
 
 ## Testing
 You can open the COM port in a terminal of your choice you should see some debugging output.
