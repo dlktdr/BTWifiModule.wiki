@@ -7,7 +7,8 @@ Choose Actions
 
 ![ClickActions](https://user-images.githubusercontent.com/281145/174525031-1d476a13-5fc1-4473-b15f-cc3688a7707d.png)
 
-Choose the Commit to Test - Can pick most recent if unsure
+Choose the Commit to Test - Can pick most recent if unsure - **Make sure there is a Green Check box** meaning it compiled successfully or there will be no artifacts to download
+
 ![SelectCommit](https://user-images.githubusercontent.com/281145/174525077-0a64b6ce-871a-447e-b5fb-49a943566142.png)
 
 Choose to Download the Artifacts - This is the binaries for all supported boards
@@ -24,7 +25,7 @@ Open in develop mode,
 ![image](https://user-images.githubusercontent.com/281145/174526548-1bb3170d-4e0a-4904-9fbf-1c3d7cfcc2ee.png)
 
 Setup like the following
-**Pick the correct subfolder from Artifacts for your board.** Shown here with the C3Mini
+**Pick the correct subfolder from Artifacts .zip file for your board.** Shown here with the C3Mini
 
 ![espflashdownloadtool](https://user-images.githubusercontent.com/281145/174525237-e97584cd-a2dc-4b25-aa93-3d176ea0a46a.png)
 
