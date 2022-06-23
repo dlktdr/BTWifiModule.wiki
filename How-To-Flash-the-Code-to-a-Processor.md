@@ -14,7 +14,13 @@ Choose the Commit to Test - Can pick most recent if unsure - **Make sure there i
 Choose to Download the Artifacts - This is the binaries for all supported boards
 ![downloadartifacts](https://user-images.githubusercontent.com/281145/174525084-8c7bd6b3-6191-4963-9787-2cb33d941209.png)
 
-## Download and open ESP Flash Tool
+## Flashing Method 1 - Use ESPHome-Flasher
+
+You can download it here https://github.com/esphome/esphome-flasher/releases grab the most recent release.
+
+Pretty straight forward in this app, pick your port. Select the firmware.bin file and click go.
+
+## Flashing Method 2 - ESP Flash Tool
 Download ESP Flash Tool https://www.espressif.com/sites/default/files/tools/flash_download_tool_3.9.2.zip
 
 Open in develop mode,
