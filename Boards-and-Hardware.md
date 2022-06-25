@@ -5,5 +5,6 @@
 * Part numbers are from digikey.com
 * Pre-Loaded Cart - https://www.digikey.ca/short/tv772hq7
 
-![BTWifi_C3Mini1u](https://user-images.githubusercontent.com/281145/175758109-f30c8915-8cdb-42a3-9ce2-f36ef5f586a3.png)
+![BTWifi_C3Mini1u](https://user-images.githubusercontent.com/281145/175758192-e5763ba9-a042-40ae-a1e6-84c38954ea01.png)
+
 
